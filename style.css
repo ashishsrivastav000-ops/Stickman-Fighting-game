@@ -1,0 +1,78 @@
+/* General page styling */
+
+body {
+    background-color: #151515;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Main heading */
+
+h1 {
+    color: orange;
+    margin-top: 25px;
+}
+
+/* Game container */
+
+.game-container {
+    width: 800px;
+    margin: 30px auto;
+}
+
+/* Health bar section */
+
+.game-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.player {
+    width: 45%;
+}
+
+.health-bar {
+    width: 100%;
+    height: 20px;
+    background-color: red;
+    border: 2px solid white;
+}
+
+#player-health,
+#computer-health {
+    width: 100%;
+    height: 100%;
+    background-color: limegreen;
+}
+
+/* Game area */
+
+canvas {
+    background: linear-gradient(#87CEEB, #e0e0e0);
+    border: 3px solid white;
+}
+
+/* Controls */
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+/* Restart button */
+
+button {
+    background-color: orange;
+    color: black;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}

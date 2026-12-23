@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stickman Fighting Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>STICKMAN FIGHTING GAME</h1>
+
+    <div class="game-container">
+        <div class="game-info">
+            <div class="player">
+                <h3>PLAYER 1</h3>
+                <div class="health-bar"><div id="player-health"></div></div>
+            </div>
+            <div class="player">
+                <h3>COMPUTER</h3>
+                <div class="health-bar"><div id="computer-health"></div></div>
+            </div>
+        </div>
+
+        <canvas id="gameCanvas" width="800" height="400">
+            Your browser does not support HTML Canvas.
+        </canvas>
+
+        <div class="controls"></div>
+
+        <button id="restart">RESTART GAME</button>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="fight.js"></script>
+    <script src="draw.js"></script>
+    <script src="ui.js"></script>
+    <script src="extras.js"></script>
+</body>
+
+</html>
